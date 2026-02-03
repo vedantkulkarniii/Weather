@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard | Premium Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Weather Card -->
+        <div class="main-card">
+            <div class="card-header">
+                <div class="location-section">
+                    <h1 class="location">San Francisco, CA</h1>
+                    <p class="date">Tuesday, February 3, 2026 • 10:30 AM</p>
+                </div>
+                <div class="weather-icon current">
+                    <svg width="80" height="80" viewBox="0 0 100 100" fill="none">
+                        <circle cx="50" cy="50" r="35" fill="#FFD700" opacity="0.8"/>
+                        <circle cx="50" cy="50" r="25" fill="#FFEB3B" opacity="0.6"/>
+                        <path d="M50 15V5M50 95V85M15 50H5M95 50H85M22 22L16 16M84 84L78 78M22 78L16 84M84 22L78 16" stroke="#FFD700" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="current-weather">
+                <div class="temperature">
+                    <span class="temp-value">72°</span>
+                    <span class="temp-unit">F</span>
+                </div>
+                <div class="condition">
+                    <h2>Sunny</h2>
+                    <p class="description">Clear skies throughout the day</p>
+                </div>
+            </div>
+
+            <!-- Weather Metrics Row -->
+            <div class="weather-metrics">
+                <div class="metric">
+                    <div class="metric-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2V6M12 18V22M6 12H2M22 12H18M19.07 4.93L17.66 6.34M6.34 17.66L4.93 19.07M19.07 19.07L17.66 17.66M6.34 6.34L4.93 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value">65%</span>
+                        <span class="metric-label">Humidity</span>
+                    </div>
+                </div>
+                
+                <div class="metric">
+                    <div class="metric-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M17.7 7.7c-.39-.39-1.04-.58-1.71-.42-1.1.26-1.98.97-2.46 1.93-.48.96-.48 2.07 0 3.03.48.96 1.36 1.67 2.46 1.93.67.16 1.32-.03 1.71-.42l3.3-3.3c.78-.78.78-2.05 0-2.83l-3.3-3.3z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 4h4v4M20 20h-4v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value">8 mph</span>
+                        <span class="metric-label">Wind Speed</span>
+                    </div>
+                </div>
+                
+                <div class="metric">
+                    <div class="metric-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value">30.15"</span>
+                        <span class="metric-label">Pressure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weekly Forecast Section -->
+        <div class="forecast-section">
+            <h3 class="section-title">7-Day Forecast</h3>
+            <div class="forecast-container">
+                <div class="forecast-day">
+                    <div class="day-name">Wed</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="20" fill="#FFD700" opacity="0.8"/>
+                            <path d="M50 25V35M50 65V75M25 50H35M65 50H75M32 32L38 38M62 62L68 68M32 68L38 62M62 38L68 32" stroke="#FFD700" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">75°</span>
+                        <span class="low-temp">58°</span>
+                    </div>
+                </div>
+                
+                <div class="forecast-day">
+                    <div class="day-name">Thu</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="20" fill="#FFD700" opacity="0.8"/>
+                            <path d="M50 25V35M50 65V75M25 50H35M65 50H75M32 32L38 38M62 62L68 68M32 68L38 62M62 38L68 32" stroke="#FFD700" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">73°</span>
+                        <span class="low-temp">56°</span>
+                    </div>
+                </div>
+                
+                <div class="forecast-day">
+                    <div class="day-name">Fri</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <path d="M20 50Q35 35 50 50Q65 65 80 50" stroke="#87CEEB" stroke-width="8" fill="none"/>
+                            <circle cx="50" cy="45" r="15" fill="#E6F3FF" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">70°</span>
+                        <span class="low-temp">54°</span>
+                    </div>
+                </div>
+                
+                <div class="forecast-day">
+                    <div class="day-name">Sat</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <path d="M20 50Q35 35 50 50Q65 65 80 50" stroke="#87CEEB" stroke-width="8" fill="none"/>
+                            <circle cx="50" cy="45" r="15" fill="#E6F3FF" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">68°</span>
+                        <span class="low-temp">52°</span>
+                    </div>
+                </div>
+                
+                <div class="forecast-day">
+                    <div class="day-name">Sun</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="15" fill="#FFD700" opacity="0.6"/>
+                            <path d="M50 20V30M50 70V80M20 50H30M70 50H80M32 32L38 38M62 62L68 68M32 68L38 62M62 38L68 32" stroke="#FFD700" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M20 20L25 25M75 75L80 80M20 80L25 75M75 25L80 30" stroke="#FFD700" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">74°</span>
+                        <span class="low-temp">59°</span>
+                    </div>
+                </div>
+                
+                <div class="forecast-day">
+                    <div class="day-name">Mon</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <rect x="20" y="35" width="60" height="30" rx="15" fill="#E0E0E0" opacity="0.7"/>
+                            <path d="M25 45L75 45" stroke="#95A5A6" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M25 55L75 55" stroke="#95A5A6" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">66°</span>
+                        <span class="low-temp">51°</span>
+                    </div>
+                </div>
+                
+                <div class="forecast-day">
+                    <div class="day-name">Tue</div>
+                    <div class="forecast-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="20" fill="#FFD700" opacity="0.8"/>
+                            <path d="M50 25V35M50 65V75M25 50H35M65 50H75M32 32L38 38M62 62L68 68M32 68L38 62M62 38L68 32" stroke="#FFD700" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="temp-range">
+                        <span class="high-temp">71°</span>
+                        <span class="low-temp">57°</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
